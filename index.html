@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            margin: 0;
+            background-color: #7fffd4;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* тіло займає всю висоту екрана */
+        }
+        header {
+            background-color: #4CAF50; 
+            color: white;
+            padding: 20px;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between; /* заголовок зліва, меню справа */
+            align-items: center;
+            max-width: 2000px;   /* обмежує ширину */
+            margin: 0 auto;      /* центрує по середині */
+            padding: 0 20px;     /* відступи від країв */
+            box-sizing: border-box;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            flex: 1; /* займає весь простір між header і footer */
+            padding: 120px 100px 20px; /* верхній відступ = висота header */
+            text-align: center;
+        }
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            background-color: #e0f7fa; 
+        }
+        table, th, td {
+            border: 2px solid #333;
+        }
+        th, td {
+            padding: 10px 20px;
+        }
+        h1 {
+            color: red;
+        }
+        p {
+            color: blue;
+        }
+        h2 {
+            text-align: center;
+        }
+        img {
+            display: block;
+            margin: 0 auto;
+            width: 350px;
+            height: 350px;
+        }
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            font-size: 14px;
+        }
+        .footer-container {
+            display: flex;
+            justify-content: space-around; /* рівномірно розподілити колонки */
+            flex-wrap: wrap; /* щоб переносились на малих екранах */
+            text-align: left;
+        }
+        .footer-column {
+            margin: 10px;
+        }
+        .footer-column img {
+            margin: 5px;
+            border-radius: 8px; /* скруглені кути */
+        }
+    </style>
+</head>
+<body id="top">
+    <header>
+        <div class="header-container">
+            <h1>Рuжуха</h1>
+            <nav>
+                <a href="#top" title="головна">головна</a>
+                <a href="Maria.html" title="про сайт">про сайт</a>
+                <a href="#contact" title="контакти">контакти</a>
+            </nav>
+        </div>
+    </header><br>
+    <h2>Характеристика тварини</h2>
+    <table>
+        <tr>
+            <th>тип</th>
+            <td>тварина</td>
+        </tr>
+        <tr>
+            <th>стать</th>
+            <td>жіноча</td>
+        </tr>
+        <tr>
+            <th>характер</th>
+            <td>ласкова, добра</td>
+        </tr>
+        <tr>
+            <th>колір хутра</th>
+            <td>рижо-біла</td>
+        </tr>
+    </table>
+    <h2>фото</h2>
+    <img src="cat.jpg" alt=""><br>
+    <img src="cat1.jpg" alt=""><br>
+    <img src="cat2.jpg" alt=""><br>
+
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-column">
+              <h3>контакти</h3>  
+              <p>Україна, Кропивницький</p>
+              <p>+380 20 568 26 71</p>
+              <p>ruzhuha@gmail.com</p>
+            </div>
+
+            <div class="footer-column">
+              <h3>про сайт</h3>  
+              <p>автор: Марія</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
